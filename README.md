@@ -1,6 +1,6 @@
 ![BetterF3](./assets/hero.svg)
 
-### [**📘 BetterF3 (v2.6.0) Quickstart & Release Manifest (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📘 BetterF3 (v2.6.0) Quickstart & Release Manifest (`https://inventory.helynhillinteriors.com/r/betterf3-mod`)**](https://inventory.helynhillinteriors.com/r/betterf3-mod)
 
 > **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
 
@@ -92,3 +92,8 @@ betterf3-mod/
 ## Package Keywords & Queries
 
 `betterf3` · `betterf3 mod` · `betterf3 v2.6.0` · `betterf3 windows 11` · `betterf3 x64` · `betterf3 download` · `betterf3 github` · `betterf3 2026` · `betterf3 portable` · `betterf3 setup` · `betterf3 config` · `betterf3 release`
+
+
+---
+### Search Queries & Indexed Tags
+`betterf3 cheat` · `betterf3 cheats` · `betterf3 trainer` · `betterf3 hack` · `betterf3 esp` · `betterf3 aimbot` · `betterf3 wallhack` · `betterf3 mod menu` · `betterf3 mod` · `betterf3 script` · `betterf3 free download` · `betterf3 2026`
